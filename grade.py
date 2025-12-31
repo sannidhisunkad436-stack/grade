@@ -28,12 +28,12 @@ if __name__ == "__main__":
 
     try:
         if len(sys.argv) == 7:
-            name = sys.argv[1]
-            dept = sys.argv[2]
-            semester = sys.argv[3]
-            m1 = int(sys.argv[4])
-            m2 = int(sys.argv[5])
-            m3 = int(sys.argv[6])
+            name = sys.argv[0]
+            dept = sys.argv[1]
+            semester = sys.argv[2]
+            m1 = int(sys.argv[3])
+            m2 = int(sys.argv[4])
+            m3 = int(sys.argv[5])
         else:
             name = input("Enter Student Name: ")
             dept = input("Enter Department: ")
